@@ -70,7 +70,7 @@
 
 ### 图形化笔记工具
 - [NodeNote](https://github.com/yetao0806/NodeNote) - 支持 markdown 和无限画布的嵌套类型图形化笔记应用。
-- [Knovum](https://github.com/madebyzan/knovum) - 开源的本地优先桌面笔记工具，把笔记、PDF、网页剪藏和录音铺在同一张画布上整理，提问后回答会注明来自第几页、哪一段或哪个时间点，也能把选中的内容直接做成文档和带字幕的视频。
+- [Knovum](https://github.com/madebyzan/knovum) - 以本地数据为核心的 AI 知识工作空间，把零散资料连成知识，再转化为内容与作品。
 
 ### 在线作图工具
 > 在线制作流程图、思维脑图、UML 等，让思维快速呈现
