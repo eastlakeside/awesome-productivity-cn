@@ -181,6 +181,9 @@
 - [Mathpix Snip](https://mathpix.com/) - 复杂数学公式识别工具 (OCR)，论文、写作的绝佳助力。 
 - [tools.fun](https://tools.fun/index.html) - 程序员实用小工具大合集。
 - [uTools](https://u.tools/) - 你的生产力工具集。
+- [VoxtMini](https://actnow.dev/zh/voxtmini) - 免费开源（Apache-2.0）的 macOS 本地语音输入、翻译与改写工具，在任意应用中按快捷键即可离线转写（[GitHub](https://github.com/hehehai/VoxtMini)）。
+- [Dicta](https://actnow.dev/zh/dicta) - macOS 本地优先的会议与录音转写总结应用，无需云端上传、无会议机器人。
+- [Inboxly](https://actnow.dev/zh/inboxly) - 轻量快速的 macOS 本地邮件客户端，通过本机模型完成邮件分类、语义搜索与摘要。
 - [Bartender](https://www.macbartender.com/) - Macos 菜单栏图标管理，建议购买[setapp](https://setapp.com/)应用包，性价比更高，或者试试更为小巧的开源产品[Dozer](https://github.com/Mortennn/Dozer)。
 - [KDE Connect](https://apps.kde.org/kdeconnect.kcm/)(*跨平台*) - 著名**开源**社区 KDE 的诸多作品之一，用于手机与电脑间共享文件、粘贴版和通知等。
 - [scrcpy](https://github.com/Genymobile/scrcpy)(*Win*) - 通过有线或无线安卓调试桥在电脑上查看并操作手机屏幕的**开源**工具。很多的所谓同类产品实际上是它的套壳。
