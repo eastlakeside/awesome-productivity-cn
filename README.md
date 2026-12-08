@@ -53,6 +53,7 @@
 - [Preserver](https://github.com/hsbalar/preserver) – 基于 Electron 的笔记管理器桌面应用程序。
 - [Simplenote](https://simplenote.com/) – 轻量、干净、免费、跨平台。
 - [Standard Notes](https://standardnotes.org/) – 一个简单且私密的笔记应用。
+- [Claude to PDF](https://neocortexai.in/claude-to-pdf) – 一键将 Claude 对话与 Artifacts 导出为 PDF、Markdown 或 JSON 归档。
 - [WorkFlowy](https://workflowy.com/) – 非常流畅的列表大纲型笔记。
 - [Dynalist](https://dynalist.io/) – 模仿 WorkFlowy 的大纲笔记，功能完善的集大成者，多端同步。
 - [flomo](https://flomoapp.com/) - 卡片笔记软件，极简的输入方式，使用标签管理信息。
