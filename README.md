@@ -180,6 +180,7 @@
 
 - [Mathpix Snip](https://mathpix.com/) - 复杂数学公式识别工具 (OCR)，论文、写作的绝佳助力。 
 - [tools.fun](https://tools.fun/index.html) - 程序员实用小工具大合集。
+- [CleanTranscript](https://cleantranscript.com/zh-tw/) - 免费免登录的 YouTube 字幕/逐字稿提取与清洗工具，支持一键去时间戳喂给 ChatGPT/Claude、导出 Obsidian Markdown，配套 [MIT 开源 CLI](https://github.com/zhaolinnan12/youtube-transcript-toolkit) 与零权限 Chrome/Edge/Firefox 扩展。
 - [uTools](https://u.tools/) - 你的生产力工具集。
 - [Bartender](https://www.macbartender.com/) - Macos 菜单栏图标管理，建议购买[setapp](https://setapp.com/)应用包，性价比更高，或者试试更为小巧的开源产品[Dozer](https://github.com/Mortennn/Dozer)。
 - [KDE Connect](https://apps.kde.org/kdeconnect.kcm/)(*跨平台*) - 著名**开源**社区 KDE 的诸多作品之一，用于手机与电脑间共享文件、粘贴版和通知等。
