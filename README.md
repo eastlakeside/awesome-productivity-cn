@@ -49,6 +49,7 @@
 - [Inkdrop](https://www.inkdrop.info/) – 一款面向 Markdown 爱好者的跨平台笔记应用。
 - [Joplin](https://joplinapp.org/) – 具有同步功能的笔记和待办事项应用程序。
 - [Notion](https://www.notion.so/) – 用于笔记、任务、wiki 和列表的一站式可高度定制的工作区。
+- [ReMynd](https://remyndai.com/) – macOS 桌面应用，为你和你的 AI 智能体提供电脑本地的“照片式记忆”，支持本地转写与 MCP。
 - [OneNote](https://www.onenote.com/) – 微软出品的非常好的结构化笔记管理解决方案。
 - [Preserver](https://github.com/hsbalar/preserver) – 基于 Electron 的笔记管理器桌面应用程序。
 - [Simplenote](https://simplenote.com/) – 轻量、干净、免费、跨平台。
