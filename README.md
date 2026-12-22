@@ -80,6 +80,7 @@
 - [asciiflow](https://asciiflow.com/#/) - 用于绘制 ASCII 图表。
 
 ### 文件管理工具
+- [Image to Excel](https://imagetoexcel.io/online-ocr) - 免费在线 AI 视觉表格 OCR 工具，支持图片、发票与扫描件 PDF 一键转结构化 Excel 与 CSV。
 > 管理你的数字资产
 
 - [Box](https://www.box.com) – 非常适合企业客户的云存储解决方案。
