@@ -179,6 +179,7 @@
 > 一些暂时没有归类的生产力
 
 - [Mathpix Snip](https://mathpix.com/) - 复杂数学公式识别工具 (OCR)，论文、写作的绝佳助力。 
+- [NeuLume OCR](https://ocr.neulume.ai/) - 视频硬字幕 OCR（导出 SRT/WebVTT，支持按时间戳搜索）与批量图片/截图 OCR（最多 1,000 个文件导出 JSONL/XLSX），提供 Batch OCR API v1、本地 stdio MCP（`uvx neulume-ocr-mcp`，11 个工具）和 7 个 Agent Skills。$4.99 一次购买即可识别 21,600 张图片或提取约 30 小时视频文字（1fps），长期有效、无需订阅、支持免注册免费试用。
 - [tools.fun](https://tools.fun/index.html) - 程序员实用小工具大合集。
 - [uTools](https://u.tools/) - 你的生产力工具集。
 - [Bartender](https://www.macbartender.com/) - Macos 菜单栏图标管理，建议购买[setapp](https://setapp.com/)应用包，性价比更高，或者试试更为小巧的开源产品[Dozer](https://github.com/Mortennn/Dozer)。
