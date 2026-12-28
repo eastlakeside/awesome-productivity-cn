@@ -116,6 +116,7 @@
 - [Topydo](https://github.com/topydo/topydo) – 使用 todo.txt 格式的强大的待办事项列表应用程序，位于 todo.txt CLI 和 Taskwarrior 之间。
 - [Trello](https://trello.com) – Jira 母公司出品的轻量级看板任务工具。
 - [VivifyScrum](https://www.vivifyscrum.com) – 适用于交付团队的敏捷项目管理应用程序。可定制的 Scrum 和看板。
+- [Pin](https://sonnik73.github.io/Pin/) – 支持 Android 和 Windows 的开源离线计划工具，可管理重复任务和习惯，使用番茄钟专注，并将任务和笔记导出为 Markdown。
 
 ### 习惯追踪器
 > 习惯是有动量惯性势头的，一旦培养起来，会产生飞轮效应。
