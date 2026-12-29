@@ -185,3 +185,4 @@
 - [KDE Connect](https://apps.kde.org/kdeconnect.kcm/)(*跨平台*) - 著名**开源**社区 KDE 的诸多作品之一，用于手机与电脑间共享文件、粘贴版和通知等。
 - [scrcpy](https://github.com/Genymobile/scrcpy)(*Win*) - 通过有线或无线安卓调试桥在电脑上查看并操作手机屏幕的**开源**工具。很多的所谓同类产品实际上是它的套壳。
 - [LyX](https://www.lyx.org/)(*跨平台*) - 所见即所想的**开源**文档处理软件，背靠数学公式吊打一切的 LaTeX，但与 LaTeX 的陡峭学习曲线相比却做到了上手难度极低，可输出为 LaTeX，写论文的好帮手。
+- [Coupang 韩国财税对账插件](https://coupang.metamirror.club/?utm_source=github&utm_medium=directory&utm_campaign=awesome_productivity_cn_20261229)(*跨平台*) - 100% 浏览器本地运行的 Chrome 扩展（[Chrome Web Store v1.3.2](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb?utm_source=github&utm_medium=directory&utm_campaign=awesome_productivity_cn_20261229)），配合零依赖 CLI 预检工具（[v1.3.2 Release](https://github.com/ldc861117/coupang-reconciler-site/releases/tag/v1.3.2)），自动完成 Coupang 采购明细、10% 增值税逆算、拆分配送与韩税 Hometax 4-Sheet 对账导出，零服务器上传。
