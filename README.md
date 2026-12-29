@@ -89,6 +89,7 @@
 - [Mega](https://mega.io/) – 非常慷慨（从一开始就 20G）和高度安全的云存储解决方案。
 - [Nextcloud](https://nextcloud.com) – 让您掌控一切的自托管生产力平台。
 - [坚果云](https://www.jianguoyun.com/) - 国产云盘，任何设备，随时随地实现文件共享。
+- [Amazon EU/UK VAT Invoice Auditor](https://amazon-vat.metamirror.club/?utm_source=github&utm_medium=directory&utm_campaign=awesome_productivity_cn_20261229)(*跨平台*) - 面向欧洲与英国站卖家的本地优先 Amazon 税务发票与 PDF ZIP 批量导出及对账审计扩展（[Chrome Web Store v1.1.4](https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg?utm_source=github&utm_medium=directory&utm_campaign=awesome_productivity_cn_20261229) / [官方 Release 与 5 秒脱敏沙盒样板包](https://github.com/ldc861117/amazon-vat-auditor-site/releases/tag/v1.1.4)），纯浏览器本地处理发票文件，零云端上传。
 
 
 ### 任务管理
