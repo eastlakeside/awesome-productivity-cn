@@ -129,6 +129,7 @@
 ### 任务自动化
 > 自动化会让生产力再度飞跃
 
+- [AstraDesk](https://github.com/Moresyl/AstraDesk)（Windows） – 在独立子会话里通过命令行或 MCP 自动操作桌面程序。适合在后台重复填写表单，主桌面的键鼠仍可正常使用。
 - [AutoIt](https://www.autoitscript.com/) – Windows 的小工具，用于自动化 Windows GUI，但它也可以用于其他目的。
 - [IFTTT](https://ifttt.com) – 允许您在 Web 服务之间创建条件语句链（称为 _recipes_），以使 Web 为您服务并提高您的生产力。
 - [Qbserve](https://qotoqot.com/qbserve/) – Mac 时间跟踪自动化：自由项目跟踪、时间表、实时生产力反馈。
